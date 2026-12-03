@@ -1,0 +1,17 @@
+# Visual Studio / CMake build output
+.vs/
+out/
+build/
+CMakeUserPresets.json
+x64/
+*.user
+
+# Compiled output
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# macOS
+.DS_Store

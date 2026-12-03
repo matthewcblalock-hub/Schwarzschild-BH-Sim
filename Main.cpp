@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 #include "Vec.h"
 #include "Camera.h"
 camera cam;

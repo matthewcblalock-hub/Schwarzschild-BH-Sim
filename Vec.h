@@ -1,6 +1,8 @@
 #pragma once
 #include <GLFW/glfw3.h>
+#ifdef __APPLE__
 #include <OpenGL/gl.h>
+#endif
 #include <cmath>
 
 class Vec3{
